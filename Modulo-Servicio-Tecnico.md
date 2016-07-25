@@ -5,8 +5,8 @@ Nuestro modulo debe encargarse de brindar interfaces a otros modulos para genera
 
 - `void init_TI()` : Esta funcion sirve para inicializar los hilos y variables internas de nuestro modulo.
 - `void join_TI()` : Esta funcion hace la espera de todos los hilos de nuestro modulo.
-- `void encender_servicio_tecnico()´ : Usada para encender este modulo.
-- `void apagar_servicio_tecnico()´ : Usada para apagar este modulo.
+- `void encender_servicio_tecnico()` : Usada para encender este modulo.
+- `void apagar_servicio_tecnico()` : Usada para apagar este modulo.
 - `void reporteDiario(void *)` : Funcion para generar y respaldar un reporte diario.
 - `void reporteSemanal(void *)` : Funcion para generar y respaldar un reporte semanal.
 
